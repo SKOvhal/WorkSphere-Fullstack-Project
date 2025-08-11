@@ -1,0 +1,26 @@
+ <div class="header">
+    <div class="logo">
+      <img src="assets/images/worksphere-logo.png" alt="Company Logo">
+    </div>
+    <div class="title">Employee Information</div>
+    <div class="nav-links">
+      <a href="/dashboard">Dashboard</a>
+      <a href="">Logout</a>
+    </div>
+  </div>
+<br>
+<div class="page-wrapper">
+<form class="form-container" [formGroup]="employee" (ngSubmit)="update()">
+<h2>Update Employee</h2>
+<label>Id : </label><input type="text" name="id" formControlName="id" readonly/><br>
+<label>Name : </label><input type="text" name="name" formControlName="name" placeholder="Enter your name"/>
+<span *ngIf="employee.get('name')?.invalid && employee.get('name')?.touched">Invalid Name</span><br>
+<label>Email : </label><input type="email" name="email"formControlName="email" placeholder="Enter your email"/>
+<span *ngIf="employee.get('email')?.invalid && employee.get('email')?.touched">Invalid Email</span><br>
+<label>Password : </label><input type="password" name="password" formControlName="password" placeholder="Enter your password">
+<span *ngIf="employee.get('password')?.invalid && employee.get('password')?.touched">Invalid Password</span><br>
+<button type="submit">Update</button><br>
+</form>
+</div>
+
+<app-footer></app-footer>

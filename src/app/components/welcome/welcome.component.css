@@ -1,0 +1,66 @@
+/* Reset and full-height layout */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: url('src/assets/images/welcome.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header styling */
+.welcome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Logo section */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+/* Navigation buttons */
+.header-right .btn {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  padding: 6px 12px;
+  border: 1px solid white;
+  border-radius: 4px;
+}
+.header-right .btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Fallback content area so background is visible */
+.main-content {
+  flex-grow: 1;
+}
+/* Center text */
+.header-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.welcome-text {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+}

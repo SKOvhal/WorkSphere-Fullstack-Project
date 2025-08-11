@@ -1,0 +1,41 @@
+<body>
+  <header class="header">
+    <div class="header__title">Employee Dashboard</div>
+    <nav class="header__nav">
+      <a href="" class="active">Home</a>
+      <a href="/login">Login</a>
+      <a href="/register">Register</a>
+    </nav>
+    <div class="header__logo">
+      <img src="assets/images/worksphere-logo.png" alt="Worksphere Logo">WorkSphere
+    </div>
+  </header>
+
+  <main>
+    <table class="table table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Password</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody *ngFor="let emp of employees">
+        <tr>
+          <td>{{emp.id}}</td>
+          <td>{{emp.name | uppercase}}</td>
+          <td>{{emp.email}}</td>
+          <td>{{emp.password | markPassword}}</td>
+          <td class="table-btn">
+            <button (click)="deleteEmployee(emp.id)" class="btn btn-danger">Delete</button>
+            &nbsp;
+            <a class="btn btn-success" [routerLink]="['/update', emp.id]">View</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+<app-footer></app-footer>

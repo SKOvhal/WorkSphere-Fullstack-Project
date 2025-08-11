@@ -1,0 +1,17 @@
+
+<app-welcome-menu></app-welcome-menu>
+<div class="page-wrapper">
+<form class="form-container" [formGroup]="employee" (ngSubmit)="register()" >
+<h2>Register</h2>
+<label>Name : </label><input type="text" name="name" formControlName="name" placeholder="Enter your name"/>
+<span *ngIf="employee.get('name')?.invalid && employee.get('name')?.touched">Invalid Name</span><br>
+<label>Email : </label><input type="email" name="email"formControlName="email" placeholder="Enter your email"/>
+<span *ngIf="employee.get('email')?.invalid && employee.get('email')?.touched">Invalid Email</span><br>
+<label>Password : </label><input type="password" name="password" formControlName="password" placeholder="Enter your password">
+<span *ngIf="employee.get('password')?.invalid && employee.get('password')?.touched">Invalid Password</span><br>
+<button type="submit">Register</button><br>
+<p>Already have an Account? <a href='/login'>Login</a></p>
+</form>
+</div>
+<img src="assets/images/welcome.jpeg" alt="Welcome Image" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: -1;">
+<app-footer></app-footer>

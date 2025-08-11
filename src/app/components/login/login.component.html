@@ -1,0 +1,17 @@
+
+<app-welcome-menu></app-welcome-menu>
+<div class="page-wrapper">
+<form class="form-container">
+  <h2>Login</h2>
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" placeholder="Enter your email" [(ngModel)]="userLogin.username" />
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" placeholder="Enter your password" [(ngModel)]="userLogin.password" />
+
+  <button (click)="login()">Login</button><br>
+  <p>Don't have an account? <a href='/register'>Register</a></p>
+</form>
+</div>
+<img src="assets/images/welcome.jpeg" alt="Welcome Image" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: -1;">
+<app-footer></app-footer>

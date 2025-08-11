@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 16px;
+  position: relative;
+}
+
+.header__title {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.header__nav {
+  position: absolute;
+  right: 100px; /* gives space for the logo */
+}
+
+.header__nav a {
+  color: #ecf0f1;
+  text-decoration: none;
+  padding: 0 12px;
+  font-size: 16px;
+}
+.header__nav a:hover {
+  color: #ddd;
+}
+.header__nav a.active {
+  border-bottom: 2px solid #04AA6D;
+}
+
+.header__logo {
+  position: absolute;
+  left: 20px;
+}
+.header__logo img {
+  height: 40px;
+  width: auto;
+}
+
+/* Table styling */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+thead {
+  background: #34495e;
+  color: #ecf0f1;
+}
+th, td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+tbody tr:hover {
+  background: #f1f1f1;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 600px) {
+  table, thead, tbody, th, td, tr { display: block; }
+  thead tr { display: none; }
+  tbody tr { margin-bottom: 15px; }
+  td {
+    padding-left: 50%;
+    position: relative;
+  }
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 16px;
+    font-weight: bold;
+  }
+}
+p{
+  color: #fff;
+}
